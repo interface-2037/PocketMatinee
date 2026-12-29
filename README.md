@@ -46,3 +46,10 @@ Your place is written to the card when you leave with **Quit** or switch off wit
 Free to use; all rights reserved (see `LICENSE`, inside both downloads). Built on [openfpgaOS](https://github.com/openfpgaOS/openfpgaCore) by ThinkElastic. The chip image, system and loader are its unchanged files; their complete source is at tag [`openfpgaos-pocket-v1.1.0`](https://github.com/openfpgaOS/openfpgaCore/tree/openfpgaos-pocket-v1.1.0). Parts made by others are listed in `THIRD-PARTY.md`, with their licences.
 
 This project is not affiliated with, endorsed or sponsored by Analogue. "Analogue" and "Analogue Pocket" are trademarks of Analogue Enterprises Ltd.
+
+## Support
+
+If this project is useful to you, you can support Interface 2037 on Buy Me a Coffee:
+https://buymeacoffee.com/interface2037
+
+Supporter donations help cover hardware, tools, and time for new releases and updates. Thank you!
