@@ -4,6 +4,12 @@
 
 Plays your own films full screen on the Analogue Pocket, with chapters and a remembered place.
 
+## Watch it
+
+<a href="https://youtube.com/shorts/zhp1hILTZxk"><img src="short.jpg" alt="Watch the PocketMatinee Short on YouTube" width="270"></a>
+
+[Watch the Short on YouTube](https://youtube.com/shorts/zhp1hILTZxk) (simulated footage)
+
 ## You need
 
 - An Analogue Pocket (firmware 2.2 or newer) and an SD card with room for your films (about 1 GB for a long film).
